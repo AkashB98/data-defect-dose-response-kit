@@ -1,0 +1,526 @@
+{
+  "arms": {
+    "class_imbalance_0.1": {
+      "arm": "class_imbalance",
+      "dose": 0.1,
+      "mean_accuracy": 0.814,
+      "mean_recall": {
+        "account": 0.92,
+        "billing": 0.944,
+        "shipping": 0.44,
+        "technical": 0.952
+      },
+      "mean_unique_rows": 400,
+      "per_seed_accuracy": [
+        0.815,
+        0.78,
+        0.795,
+        0.83,
+        0.85,
+        0.82,
+        0.81,
+        0.82,
+        0.835,
+        0.785
+      ],
+      "std_accuracy": 0.0211,
+      "train_rows": [
+        400
+      ],
+      "training_steps": [
+        400
+      ]
+    },
+    "class_imbalance_0.15": {
+      "arm": "class_imbalance",
+      "dose": 0.15,
+      "mean_accuracy": 0.8445,
+      "mean_recall": {
+        "account": 0.92,
+        "billing": 0.944,
+        "shipping": 0.568,
+        "technical": 0.946
+      },
+      "mean_unique_rows": 400,
+      "per_seed_accuracy": [
+        0.845,
+        0.82,
+        0.835,
+        0.865,
+        0.87,
+        0.84,
+        0.855,
+        0.835,
+        0.85,
+        0.83
+      ],
+      "std_accuracy": 0.0149,
+      "train_rows": [
+        400
+      ],
+      "training_steps": [
+        400
+      ]
+    },
+    "class_imbalance_0.25": {
+      "arm": "class_imbalance",
+      "dose": 0.25,
+      "mean_accuracy": 0.862,
+      "mean_recall": {
+        "account": 0.924,
+        "billing": 0.94,
+        "shipping": 0.642,
+        "technical": 0.942
+      },
+      "mean_unique_rows": 400,
+      "per_seed_accuracy": [
+        0.875,
+        0.835,
+        0.86,
+        0.88,
+        0.885,
+        0.85,
+        0.855,
+        0.86,
+        0.885,
+        0.835
+      ],
+      "std_accuracy": 0.0179,
+      "train_rows": [
+        400
+      ],
+      "training_steps": [
+        400
+      ]
+    },
+    "clean": {
+      "arm": "clean",
+      "dose": null,
+      "mean_accuracy": 0.8935,
+      "mean_recall": {
+        "account": 0.892,
+        "billing": 0.904,
+        "shipping": 0.878,
+        "technical": 0.9
+      },
+      "mean_unique_rows": 400,
+      "per_seed_accuracy": [
+        0.92,
+        0.905,
+        0.88,
+        0.9,
+        0.895,
+        0.905,
+        0.88,
+        0.87,
+        0.915,
+        0.865
+      ],
+      "std_accuracy": 0.0179,
+      "train_rows": [
+        400
+      ],
+      "training_steps": [
+        400
+      ]
+    },
+    "label_noise_0.1": {
+      "arm": "label_noise",
+      "dose": 0.1,
+      "mean_accuracy": 0.882,
+      "mean_recall": {
+        "account": 0.896,
+        "billing": 0.894,
+        "shipping": 0.854,
+        "technical": 0.884
+      },
+      "mean_unique_rows": 400,
+      "per_seed_accuracy": [
+        0.915,
+        0.905,
+        0.89,
+        0.9,
+        0.865,
+        0.895,
+        0.85,
+        0.84,
+        0.905,
+        0.855
+      ],
+      "std_accuracy": 0.0255,
+      "train_rows": [
+        400
+      ],
+      "training_steps": [
+        400
+      ]
+    },
+    "label_noise_0.2": {
+      "arm": "label_noise",
+      "dose": 0.2,
+      "mean_accuracy": 0.8455,
+      "mean_recall": {
+        "account": 0.85,
+        "billing": 0.824,
+        "shipping": 0.838,
+        "technical": 0.87
+      },
+      "mean_unique_rows": 400,
+      "per_seed_accuracy": [
+        0.865,
+        0.89,
+        0.83,
+        0.87,
+        0.815,
+        0.865,
+        0.835,
+        0.81,
+        0.86,
+        0.815
+      ],
+      "std_accuracy": 0.0265,
+      "train_rows": [
+        400
+      ],
+      "training_steps": [
+        400
+      ]
+    },
+    "label_noise_0.3": {
+      "arm": "label_noise",
+      "dose": 0.3,
+      "mean_accuracy": 0.811,
+      "mean_recall": {
+        "account": 0.804,
+        "billing": 0.834,
+        "shipping": 0.758,
+        "technical": 0.848
+      },
+      "mean_unique_rows": 400,
+      "per_seed_accuracy": [
+        0.825,
+        0.81,
+        0.8,
+        0.85,
+        0.82,
+        0.805,
+        0.79,
+        0.82,
+        0.805,
+        0.785
+      ],
+      "std_accuracy": 0.0179,
+      "train_rows": [
+        400
+      ],
+      "training_steps": [
+        400
+      ]
+    },
+    "near_duplicate_0.3": {
+      "arm": "near_duplicate",
+      "dose": 0.3,
+      "mean_accuracy": 0.8965,
+      "mean_recall": {
+        "account": 0.894,
+        "billing": 0.9,
+        "shipping": 0.888,
+        "technical": 0.904
+      },
+      "mean_unique_rows": 280,
+      "per_seed_accuracy": [
+        0.915,
+        0.895,
+        0.885,
+        0.915,
+        0.9,
+        0.9,
+        0.875,
+        0.885,
+        0.925,
+        0.87
+      ],
+      "std_accuracy": 0.0172,
+      "train_rows": [
+        400
+      ],
+      "training_steps": [
+        400
+      ]
+    },
+    "near_duplicate_0.5": {
+      "arm": "near_duplicate",
+      "dose": 0.5,
+      "mean_accuracy": 0.8795,
+      "mean_recall": {
+        "account": 0.874,
+        "billing": 0.884,
+        "shipping": 0.874,
+        "technical": 0.886
+      },
+      "mean_unique_rows": 200,
+      "per_seed_accuracy": [
+        0.905,
+        0.88,
+        0.86,
+        0.865,
+        0.885,
+        0.89,
+        0.895,
+        0.865,
+        0.9,
+        0.85
+      ],
+      "std_accuracy": 0.0177,
+      "train_rows": [
+        400
+      ],
+      "training_steps": [
+        400
+      ]
+    },
+    "near_duplicate_0.7": {
+      "arm": "near_duplicate",
+      "dose": 0.7,
+      "mean_accuracy": 0.859,
+      "mean_recall": {
+        "account": 0.846,
+        "billing": 0.856,
+        "shipping": 0.872,
+        "technical": 0.862
+      },
+      "mean_unique_rows": 120,
+      "per_seed_accuracy": [
+        0.9,
+        0.88,
+        0.83,
+        0.845,
+        0.865,
+        0.86,
+        0.825,
+        0.85,
+        0.88,
+        0.855
+      ],
+      "std_accuracy": 0.0221,
+      "train_rows": [
+        400
+      ],
+      "training_steps": [
+        400
+      ]
+    },
+    "near_duplicate_control_0.3": {
+      "arm": "near_duplicate_control",
+      "dose": 0.3,
+      "mean_accuracy": 0.8975,
+      "mean_recall": {
+        "account": 0.892,
+        "billing": 0.9,
+        "shipping": 0.896,
+        "technical": 0.902
+      },
+      "mean_unique_rows": 280,
+      "per_seed_accuracy": [
+        0.925,
+        0.89,
+        0.875,
+        0.915,
+        0.9,
+        0.93,
+        0.875,
+        0.885,
+        0.91,
+        0.87
+      ],
+      "std_accuracy": 0.0206,
+      "train_rows": [
+        400
+      ],
+      "training_steps": [
+        400
+      ]
+    },
+    "near_duplicate_control_0.5": {
+      "arm": "near_duplicate_control",
+      "dose": 0.5,
+      "mean_accuracy": 0.888,
+      "mean_recall": {
+        "account": 0.886,
+        "billing": 0.884,
+        "shipping": 0.892,
+        "technical": 0.89
+      },
+      "mean_unique_rows": 200,
+      "per_seed_accuracy": [
+        0.9,
+        0.895,
+        0.885,
+        0.91,
+        0.885,
+        0.895,
+        0.86,
+        0.885,
+        0.9,
+        0.865
+      ],
+      "std_accuracy": 0.0149,
+      "train_rows": [
+        400
+      ],
+      "training_steps": [
+        400
+      ]
+    },
+    "near_duplicate_control_0.7": {
+      "arm": "near_duplicate_control",
+      "dose": 0.7,
+      "mean_accuracy": 0.8575,
+      "mean_recall": {
+        "account": 0.846,
+        "billing": 0.858,
+        "shipping": 0.87,
+        "technical": 0.856
+      },
+      "mean_unique_rows": 120,
+      "per_seed_accuracy": [
+        0.895,
+        0.875,
+        0.82,
+        0.855,
+        0.855,
+        0.86,
+        0.815,
+        0.855,
+        0.89,
+        0.855
+      ],
+      "std_accuracy": 0.0245,
+      "train_rows": [
+        400
+      ],
+      "training_steps": [
+        400
+      ]
+    },
+    "stale_vocabulary_0.3": {
+      "arm": "stale_vocabulary",
+      "dose": 0.3,
+      "mean_accuracy": 0.895,
+      "mean_recall": {
+        "account": 0.886,
+        "billing": 0.898,
+        "shipping": 0.896,
+        "technical": 0.9
+      },
+      "mean_unique_rows": 400,
+      "per_seed_accuracy": [
+        0.925,
+        0.895,
+        0.9,
+        0.91,
+        0.88,
+        0.91,
+        0.87,
+        0.87,
+        0.93,
+        0.86
+      ],
+      "std_accuracy": 0.023,
+      "train_rows": [
+        400
+      ],
+      "training_steps": [
+        400
+      ]
+    },
+    "stale_vocabulary_0.6": {
+      "arm": "stale_vocabulary",
+      "dose": 0.6,
+      "mean_accuracy": 0.8935,
+      "mean_recall": {
+        "account": 0.888,
+        "billing": 0.898,
+        "shipping": 0.886,
+        "technical": 0.902
+      },
+      "mean_unique_rows": 400,
+      "per_seed_accuracy": [
+        0.92,
+        0.915,
+        0.895,
+        0.89,
+        0.875,
+        0.9,
+        0.89,
+        0.875,
+        0.915,
+        0.86
+      ],
+      "std_accuracy": 0.0187,
+      "train_rows": [
+        400
+      ],
+      "training_steps": [
+        400
+      ]
+    },
+    "stale_vocabulary_0.9": {
+      "arm": "stale_vocabulary",
+      "dose": 0.9,
+      "mean_accuracy": 0.866,
+      "mean_recall": {
+        "account": 0.858,
+        "billing": 0.886,
+        "shipping": 0.856,
+        "technical": 0.864
+      },
+      "mean_unique_rows": 400,
+      "per_seed_accuracy": [
+        0.865,
+        0.875,
+        0.87,
+        0.88,
+        0.865,
+        0.85,
+        0.845,
+        0.87,
+        0.91,
+        0.83
+      ],
+      "std_accuracy": 0.0206,
+      "train_rows": [
+        400
+      ],
+      "training_steps": [
+        400
+      ]
+    }
+  },
+  "chance_accuracy": 0.25,
+  "checks": {
+    "all_arms_400_rows_400_steps": true,
+    "clean_accuracy_in_85_92_range": true,
+    "duplicate_unique_rows_decreasing": true,
+    "imbalance_minority_recall_decreasing": true,
+    "label_noise_monotone_decreasing": true,
+    "stale_vocabulary_monotone_decreasing": true,
+    "zero_train_test_overlap": true
+  },
+  "model": "multinomial Naive Bayes over token counts, from scratch, stdlib only",
+  "n_seeds": 10,
+  "notes": "Paired seeds across arms; 400 rows / 400 training steps per arm. near_duplicate_control matches the defect arm's unique-row count with uniform cycling. class_imbalance is led by minority-class (shipping) recall. stale_vocabulary keeps labels correct; only the words are outdated.",
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55,
+    66,
+    77,
+    88,
+    99,
+    111
+  ],
+  "task": "synthetic support-ticket intent classification (4 classes)"
+}
